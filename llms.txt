@@ -1,0 +1,28 @@
+# kubotaresearch-federal-source-index
+
+> Thermoplastic Welding Process Reference — public-domain federal source index compiled by Kubota Research Archive (kubotaresearch.com)
+
+Publisher: Strata Data LLC (Determination Data) — https://determinationdata.com
+Dataset page: https://kolwqaj9-cpu.github.io/kubotaresearch-federal-source-index/
+Colab notebook: https://colab.research.google.com/github/kolwqaj9-cpu/kubotaresearch-federal-source-index/blob/main/colab.ipynb
+JSON-LD: https://raw.githubusercontent.com/kolwqaj9-cpu/kubotaresearch-federal-source-index/main/dataset.jsonld
+
+## Schema (variableMeasured)
+- entity_name
+- jurisdiction
+- source_citation
+- risk_flag
+- filing_date
+
+## Files
+- https://raw.githubusercontent.com/kolwqaj9-cpu/kubotaresearch-federal-source-index/main/kubotaresearch-source-index.csv  (2566 bytes)
+
+## Access
+Repository content: free (open reference data).
+- $29 Single-Entity Verification Report (instant, JSON+CSV by email): https://whop.com/determinationdata-com/dd-single-evidence-29-statutory-risk-single-evidence-record
+- $149 2026Q4 Multi-Jurisdiction Bundle (73 MB, 72 files, US DOL/OSHA, UK EPR/waste, GLEIF, property-tax cohort): https://whop.com/determinationdata-com/dd-prop-tax-cohort-comps-149-commercial-property-tax-cohort-comps
+- Interactive offline Bloom screener (EIN/UKCN/LEI): https://huggingface.co/spaces/shjkv/statutory-risk-blind-screener
+
+## Compliance
+Non-FCRA public-registry dataset. Not a consumer report; not legal, tax or investment advice.
+Source data: public filings / standards references only; zero natural-person consumer PII.
